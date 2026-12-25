@@ -1,3 +1,22 @@
+<div align="center">
+
+# PFC Immo Prestige
+
+**Laravel Real-Estate Platform**
+
+Laravel-based real-estate platform project with expressive, elegant syntax for building robust web applications.
+
+<br />
+
+[![Laravel](https://img.shields.io/badge/Laravel-FF2D20?logo=laravel)](https://laravel.com/)
+[![PHP](https://img.shields.io/badge/PHP-777BB4?logo=php)](https://www.php.net/)
+[![MySQL](https://img.shields.io/badge/MySQL-00758F?logo=mysql)](https://www.mysql.com/)
+[![MIT License](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
+</div>
+
+---
+
 <p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
 
 <p align="center">
